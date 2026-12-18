@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Compare Images UI\n\nConnect the images to `left` and `right`. Set `width` and `height` to limit the viewer size. The defaults are 1400 × 900.\n\nRun the graph to inspect the result in a separate window. Drag the divider to compare details.",
+  "name": "Compare Images UI",
+  "category": "IMAGE",
+  "short-description": "Compare two images with an interactive split view.",
+  "version": "1",
+  "dependencies": []
+}

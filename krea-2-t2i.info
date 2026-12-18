@@ -1,0 +1,14 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Krea 2 Text to Image\n\nEnter a `prompt`, choose an `aspect-ratio` and set `megapixels`. Adjust `seed` and `steps` for sampling. To apply a LoRA, select a file and set `lora-str` with `enable-lora` on.\n\nThe workflow expects Krea 2 Turbo, the Qwen3 VL 4B encoder, the Qwen Image VAE and a ComfyUI `ResolutionSelector` node. Ollama is only used when `enhance-prompt` is enabled. The graph requests that ComfyUI unload models after generation.\n\nUse `output-image` for the result, `prompt_` for the final prompt and `comfyui_error_` for errors.",
+  "name": "Krea 2 Text to Image",
+  "category": "KREA",
+  "short-description": "Generate an image with Krea 2 Turbo, optional LoRA and Ollama prompt enhancement.",
+  "version": "1",
+  "dependencies": [
+    "comfyui",
+    "ResolutionSelector",
+    "ollama"
+  ]
+}

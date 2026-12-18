@@ -1,0 +1,13 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Kandinsky Upscale\n\nInstall the ComfyUI-FL-KandinskySR extension in ComfyUI. The workflow uses `FLKandinskySRModelLoader` and `FLKandinskySRUpscale`.\n\nConnect `image`, select an `upscale_factor` and adjust `creativity`. The defaults are 4× and 6. Read the result from `image-0_`.",
+  "name": "Kandinsky Upscale",
+  "category": "IMAGE",
+  "short-description": "Upscale an image with Kandinsky SR and adjust how much detail it adds.",
+  "version": "1",
+  "dependencies": [
+    "comfyui",
+    "ComfyUI-FL-KandinskySR"
+  ]
+}

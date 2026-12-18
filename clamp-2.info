@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Clamp 2\n\nThis copy has the same graph as Clamp. Pass `number`, `min` and `max` to get the bounded value on `clamped_` and its integer form on `clamped_int_`.",
+  "name": "Clamp 2",
+  "category": "MATH",
+  "short-description": "An identical copy of Clamp for graphs that reference clamp-2.neu.",
+  "version": "1",
+  "dependencies": []
+}

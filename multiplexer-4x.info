@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Multiplexer 4×\n\nGive `key_1` through `key_4` unique labels and supply `value_1` through `value_4`. Use `key` to select the value to send to `value`. Both two-way selectors are embedded.",
+  "name": "Multiplexer 4×",
+  "category": "LOGIC",
+  "short-description": "Route one of four keyed values to a single output.",
+  "version": "1",
+  "dependencies": []
+}

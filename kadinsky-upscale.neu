@@ -1,0 +1,1234 @@
+{
+    "nodes": [
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "workflowOverride",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "edits",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "bypassNodes",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "disableNodes",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "preparedPrompt",
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": true
+                },
+                {
+                    "label": "sourceWorkflow",
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": true
+                },
+                {
+                    "label": "outputs",
+                    "ioState": "output",
+                    "type": "java.util.ArrayList",
+                    "required": true
+                },
+                {
+                    "label": "images",
+                    "ioState": "output",
+                    "type": "java.util.ArrayList",
+                    "required": true
+                },
+                {
+                    "label": "image-0",
+                    "ioState": "output",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": true
+                },
+                {
+                    "label": "videos",
+                    "ioState": "output",
+                    "type": "java.util.ArrayList",
+                    "required": true
+                },
+                {
+                    "label": "video-0",
+                    "ioState": "output",
+                    "type": "com.jinteractive.media.Video",
+                    "required": true
+                },
+                {
+                    "label": "files",
+                    "ioState": "output",
+                    "type": "java.util.ArrayList",
+                    "required": true
+                },
+                {
+                    "label": "file-0",
+                    "ioState": "output",
+                    "type": "java.io.File",
+                    "required": true
+                },
+                {
+                    "label": "models",
+                    "ioState": "output",
+                    "type": "java.util.ArrayList",
+                    "required": true
+                },
+                {
+                    "label": "model-0",
+                    "ioState": "output",
+                    "type": "java.io.File",
+                    "required": true
+                },
+                {
+                    "label": "model-0-path",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "1.(FLKandinskySRModelLoader): download_if_missing",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "options": "bf16\nfp32",
+                    "label": "1.(FLKandinskySRModelLoader): precision",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "1.(FLKandinskySRModelLoader): torch_compile",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "options": "auto\nsdpa\nsage",
+                    "label": "1.(FLKandinskySRModelLoader): attention",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": -466154554
+                    },
+                    "label": "2.(LoadImage): image",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "3.(FLKandinskySRUpscale): overlap",
+                    "ioState": "input",
+                    "type": "java.lang.Double",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "3.(FLKandinskySRUpscale): tile_batch_size",
+                    "ioState": "input",
+                    "type": "java.lang.Integer",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 226233288
+                    },
+                    "options": "4\n2",
+                    "label": "3.(FLKandinskySRUpscale): upscale_factor",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1159990217
+                    },
+                    "label": "3.(FLKandinskySRUpscale): creativity",
+                    "ioState": "input",
+                    "type": "java.lang.Integer",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "4.(SaveImage): filename_prefix",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                }
+            ],
+            "id": -681440315,
+            "class": "com.loom.graph.nodes.AutoComfyUIWorkflowNode",
+            "properties": {
+                "quick_1.(FLKandinskySRModelLoader): attention": "auto",
+                "quick_1.(FLKandinskySRModelLoader): torch_compile": false,
+                "workflow": {
+                    "last_link_id": 3,
+                    "nodes": [
+                        {
+                            "outputs": [{
+                                "name": "model",
+                                "links": [1],
+                                "type": "KANDINSKY_SR_MODEL"
+                            }],
+                            "color": "#16727c",
+                            "widgets_values": [
+                                true,
+                                "bf16",
+                                "auto",
+                                false
+                            ],
+                            "inputs": [],
+                            "flags": {},
+                            "type": "FLKandinskySRModelLoader",
+                            "mode": 0,
+                            "bgcolor": "#4F0074",
+                            "size": [
+                                340,
+                                150
+                            ],
+                            "pos": [
+                                40,
+                                60
+                            ],
+                            "id": 1,
+                            "properties": {
+                                "ver": "2effe40742fba71349af7701248aa2f4e0d80fc2",
+                                "aux_id": "filliptm/ComfyUI-FL-KandinskySR",
+                                "Node name for S&R": "FLKandinskySRModelLoader"
+                            },
+                            "order": 0,
+                            "widgets_values_named": {
+                                "download_if_missing": true,
+                                "precision": "bf16",
+                                "torch_compile": false,
+                                "attention": "auto"
+                            }
+                        },
+                        {
+                            "mode": 0,
+                            "outputs": [
+                                {
+                                    "name": "IMAGE",
+                                    "links": [2],
+                                    "type": "IMAGE"
+                                },
+                                {
+                                    "name": "MASK",
+                                    "links": null,
+                                    "type": "MASK"
+                                }
+                            ],
+                            "size": [
+                                340,
+                                380
+                            ],
+                            "pos": [
+                                40,
+                                260
+                            ],
+                            "widgets_values": [
+                                "asedgbtdky.png",
+                                "image"
+                            ],
+                            "inputs": [],
+                            "flags": {},
+                            "id": 2,
+                            "type": "LoadImage",
+                            "properties": {
+                                "cnr_id": "comfy-core",
+                                "ver": "0.45.0",
+                                "Node name for S&R": "LoadImage"
+                            },
+                            "order": 1,
+                            "widgets_values_named": {
+                                "image": "asedgbtdky.png",
+                                "upload": "image"
+                            }
+                        },
+                        {
+                            "outputs": [{
+                                "name": "images",
+                                "links": [3],
+                                "type": "IMAGE"
+                            }],
+                            "color": "#16727c",
+                            "widgets_values": [
+                                "4",
+                                6,
+                                0.25,
+                                1
+                            ],
+                            "inputs": [
+                                {
+                                    "name": "model",
+                                    "link": 1,
+                                    "type": "KANDINSKY_SR_MODEL"
+                                },
+                                {
+                                    "name": "images",
+                                    "link": 2,
+                                    "type": "IMAGE"
+                                }
+                            ],
+                            "flags": {},
+                            "type": "FLKandinskySRUpscale",
+                            "mode": 0,
+                            "bgcolor": "#4F0074",
+                            "size": [
+                                340,
+                                200
+                            ],
+                            "pos": [
+                                420,
+                                60
+                            ],
+                            "id": 3,
+                            "properties": {
+                                "ver": "2effe40742fba71349af7701248aa2f4e0d80fc2",
+                                "aux_id": "filliptm/ComfyUI-FL-KandinskySR",
+                                "Node name for S&R": "FLKandinskySRUpscale"
+                            },
+                            "order": 2,
+                            "widgets_values_named": {
+                                "overlap": 0.25,
+                                "tile_batch_size": 1,
+                                "upscale_factor": "4",
+                                "creativity": 6
+                            }
+                        },
+                        {
+                            "mode": 0,
+                            "outputs": [{
+                                "name": "images",
+                                "links": null,
+                                "type": "IMAGE"
+                            }],
+                            "size": [
+                                520,
+                                580
+                            ],
+                            "pos": [
+                                800,
+                                60
+                            ],
+                            "widgets_values": ["KandinskySR"],
+                            "inputs": [{
+                                "name": "images",
+                                "link": 3,
+                                "type": "IMAGE"
+                            }],
+                            "flags": {},
+                            "id": 4,
+                            "type": "SaveImage",
+                            "properties": {
+                                "cnr_id": "comfy-core",
+                                "ver": "0.45.0",
+                                "Node name for S&R": "SaveImage"
+                            },
+                            "order": 3,
+                            "widgets_values_named": {"filename_prefix": "KandinskySR"}
+                        }
+                    ],
+                    "extra": {
+                        "VHS_KeepIntermediate": true,
+                        "VHS_MetadataImage": true,
+                        "VHS_latentpreviewrate": 0,
+                        "frontendVersion": "1.59.1",
+                        "VHS_latentpreview": false,
+                        "ds": {
+                            "offset": [
+                                142.9188872836663,
+                                -25.460827781563182
+                            ],
+                            "scale": 1.228459735736725
+                        }
+                    },
+                    "groups": [],
+                    "links": [
+                        [
+                            1,
+                            1,
+                            0,
+                            3,
+                            0,
+                            "KANDINSKY_SR_MODEL"
+                        ],
+                        [
+                            2,
+                            2,
+                            0,
+                            3,
+                            1,
+                            "IMAGE"
+                        ],
+                        [
+                            3,
+                            3,
+                            0,
+                            4,
+                            0,
+                            "IMAGE"
+                        ]
+                    ],
+                    "id": "ccc9af5f-b077-409a-8cf8-830400a146cd",
+                    "config": {},
+                    "version": 0.4,
+                    "last_node_id": 4,
+                    "revision": 0
+                },
+                "origin": "/Users/kingroka/Downloads/kadinsky-upscale.json",
+                "quick_edits": "",
+                "workflowObjectInfo": {
+                    "FLKandinskySRUpscale": {
+                        "output_is_list": [false],
+                        "api_node": false,
+                        "has_intermediate_output": false,
+                        "price_badge": null,
+                        "dev_only": false,
+                        "is_input_list": false,
+                        "python_module": "custom_nodes.ComfyUI-FL-KandinskySR",
+                        "deprecated": false,
+                        "description": "One-step diffusion super-resolution, x2 or x4. The image is processed in 1024 px output tiles blended with Hanning windows, so any size works. Batches are upscaled image by image.",
+                        "essentials_category": null,
+                        "experimental": false,
+                        "__loom_input_order": [
+                            "input",
+                            "input_order",
+                            "is_input_list",
+                            "output",
+                            "output_is_list",
+                            "output_name",
+                            "output_tooltips",
+                            "output_matchtypes",
+                            "name",
+                            "display_name",
+                            "description",
+                            "python_module",
+                            "category",
+                            "output_node",
+                            "deprecated",
+                            "experimental",
+                            "dev_only",
+                            "api_node",
+                            "price_badge",
+                            "search_aliases",
+                            "essentials_category",
+                            "has_intermediate_output"
+                        ],
+                        "display_name": "FL Kandinsky SR Upscale",
+                        "input_order": {
+                            "__loom_input_order": ["required"],
+                            "required": [
+                                "model",
+                                "images",
+                                "upscale_factor",
+                                "creativity",
+                                "overlap",
+                                "tile_batch_size"
+                            ]
+                        },
+                        "output_matchtypes": null,
+                        "output": ["IMAGE"],
+                        "output_name": ["images"],
+                        "input": {
+                            "__loom_input_order": ["required"],
+                            "required": {
+                                "images": [
+                                    "IMAGE",
+                                    {"__loom_input_order": []}
+                                ],
+                                "overlap": [
+                                    "FLOAT",
+                                    {
+                                        "default": 0.25,
+                                        "min": 0,
+                                        "max": 0.75,
+                                        "tooltip": "Tile overlap. 0.25 is the reference; more overlap is smoother but slower.",
+                                        "step": 0.05,
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default",
+                                            "min",
+                                            "max",
+                                            "step"
+                                        ]
+                                    }
+                                ],
+                                "tile_batch_size": [
+                                    "INT",
+                                    {
+                                        "default": 1,
+                                        "min": 1,
+                                        "max": 32,
+                                        "tooltip": "Tiles encoded, denoised and decoded together. The model is compute-bound, so 1 is as fast as larger batches; each extra tile adds about 2.5 GB of VRAM.",
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default",
+                                            "min",
+                                            "max"
+                                        ]
+                                    }
+                                ],
+                                "upscale_factor": [
+                                    "COMBO",
+                                    {
+                                        "multiselect": false,
+                                        "default": "4",
+                                        "options": [
+                                            "4",
+                                            "2"
+                                        ],
+                                        "__loom_input_order": [
+                                            "default",
+                                            "multiselect",
+                                            "options"
+                                        ]
+                                    }
+                                ],
+                                "model": [
+                                    "KANDINSKY_SR_MODEL",
+                                    {"__loom_input_order": []}
+                                ],
+                                "__loom_input_order": [
+                                    "model",
+                                    "images",
+                                    "upscale_factor",
+                                    "creativity",
+                                    "overlap",
+                                    "tile_batch_size"
+                                ],
+                                "creativity": [
+                                    "INT",
+                                    {
+                                        "default": 4,
+                                        "min": 0,
+                                        "max": 8,
+                                        "display": "slider",
+                                        "tooltip": "Calibrated strength 0..8. 4 is the model default; lower stays closer to the input, higher invents more detail.",
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default",
+                                            "min",
+                                            "max",
+                                            "display"
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        "name": "FLKandinskySRUpscale",
+                        "output_tooltips": [null],
+                        "output_node": false,
+                        "category": "FL/KandinskySR",
+                        "search_aliases": [
+                            "kandinsky",
+                            "super resolution",
+                            "image upscale",
+                            "sr",
+                            "x4",
+                            "x2"
+                        ]
+                    },
+                    "FLKandinskySRModelLoader": {
+                        "output_is_list": [false],
+                        "api_node": false,
+                        "has_intermediate_output": false,
+                        "price_badge": null,
+                        "dev_only": false,
+                        "is_input_list": false,
+                        "python_module": "custom_nodes.ComfyUI-FL-KandinskySR",
+                        "deprecated": false,
+                        "description": "Load Kandinsky ImageSR 2.0 (transformer + FLUX VAE) from models/kandinsky_sr. Missing files download from Hugging Face only when this node executes.",
+                        "essentials_category": null,
+                        "experimental": false,
+                        "__loom_input_order": [
+                            "input",
+                            "input_order",
+                            "is_input_list",
+                            "output",
+                            "output_is_list",
+                            "output_name",
+                            "output_tooltips",
+                            "output_matchtypes",
+                            "name",
+                            "display_name",
+                            "description",
+                            "python_module",
+                            "category",
+                            "output_node",
+                            "deprecated",
+                            "experimental",
+                            "dev_only",
+                            "api_node",
+                            "price_badge",
+                            "search_aliases",
+                            "essentials_category",
+                            "has_intermediate_output"
+                        ],
+                        "display_name": "FL Kandinsky SR Model Loader",
+                        "input_order": {
+                            "__loom_input_order": ["required"],
+                            "required": [
+                                "download_if_missing",
+                                "precision",
+                                "attention",
+                                "torch_compile"
+                            ]
+                        },
+                        "output_matchtypes": null,
+                        "output": ["KANDINSKY_SR_MODEL"],
+                        "output_name": ["model"],
+                        "input": {
+                            "__loom_input_order": ["required"],
+                            "required": {
+                                "download_if_missing": [
+                                    "BOOLEAN",
+                                    {
+                                        "default": true,
+                                        "tooltip": "Download kandinskylab/Kandinsky-ImageSR-2.0 (10.4 GB) into models/kandinsky_sr when it is missing.",
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default"
+                                        ]
+                                    }
+                                ],
+                                "precision": [
+                                    "COMBO",
+                                    {
+                                        "multiselect": false,
+                                        "default": "bf16",
+                                        "tooltip": "bf16 (9.8 GB VRAM) matches the reference. fp32 doubles memory for no visible gain.",
+                                        "options": [
+                                            "bf16",
+                                            "fp32"
+                                        ],
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default",
+                                            "multiselect",
+                                            "options"
+                                        ]
+                                    }
+                                ],
+                                "torch_compile": [
+                                    "BOOLEAN",
+                                    {
+                                        "default": false,
+                                        "tooltip": "Compile the transformer blocks with torch.compile (needs Triton; triton-windows on Windows). About 20% faster per tile after a one-time compile of roughly a minute.",
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default"
+                                        ]
+                                    }
+                                ],
+                                "attention": [
+                                    "COMBO",
+                                    {
+                                        "multiselect": false,
+                                        "default": "auto",
+                                        "tooltip": "auto: ComfyUI's attention setting. sdpa: PyTorch scaled_dot_product_attention. sage: SageAttention if installed.",
+                                        "options": [
+                                            "auto",
+                                            "sdpa",
+                                            "sage"
+                                        ],
+                                        "__loom_input_order": [
+                                            "tooltip",
+                                            "default",
+                                            "multiselect",
+                                            "options"
+                                        ]
+                                    }
+                                ],
+                                "__loom_input_order": [
+                                    "download_if_missing",
+                                    "precision",
+                                    "attention",
+                                    "torch_compile"
+                                ]
+                            }
+                        },
+                        "name": "FLKandinskySRModelLoader",
+                        "output_tooltips": [null],
+                        "output_node": false,
+                        "category": "FL/KandinskySR",
+                        "search_aliases": [
+                            "kandinsky",
+                            "super resolution",
+                            "image upscale",
+                            "sr",
+                            "upscaler"
+                        ]
+                    },
+                    "LoadImage": {
+                        "output_is_list": [
+                            false,
+                            false
+                        ],
+                        "has_intermediate_output": false,
+                        "is_input_list": false,
+                        "python_module": "nodes",
+                        "description": "",
+                        "essentials_category": "Basics",
+                        "__loom_input_order": [
+                            "input",
+                            "input_order",
+                            "is_input_list",
+                            "output",
+                            "output_is_list",
+                            "output_name",
+                            "name",
+                            "display_name",
+                            "description",
+                            "python_module",
+                            "category",
+                            "output_node",
+                            "has_intermediate_output",
+                            "search_aliases",
+                            "essentials_category"
+                        ],
+                        "display_name": "Load Image",
+                        "input_order": {
+                            "__loom_input_order": ["required"],
+                            "required": ["image"]
+                        },
+                        "output": [
+                            "IMAGE",
+                            "MASK"
+                        ],
+                        "output_name": [
+                            "IMAGE",
+                            "MASK"
+                        ],
+                        "input": {
+                            "__loom_input_order": ["required"],
+                            "required": {
+                                "image": [
+                                    [
+                                        "aasdasdasdssss.png",
+                                        "asedgbtdky.png",
+                                        "c05c723df6a91a054b58061516b5f7d8.png",
+                                        "deo-6aee643d-aafb-473d-89a2-421e239678c7.png",
+                                        "deo-78a53860-cfca-43d9-ab68-9e6820f03875.png",
+                                        "example_image.jpg",
+                                        "groceries.jpg",
+                                        "h3up_taxi_small.jpg",
+                                        "h3up_test_1024.jpg",
+                                        "h3up_test_512.jpg",
+                                        "icon.png",
+                                        "image.png",
+                                        "vintage_yellow_taxi.png",
+                                        "white-hotel-on-rocky-island.png"
+                                    ],
+                                    {
+                                        "image_upload": true,
+                                        "__loom_input_order": ["image_upload"]
+                                    }
+                                ],
+                                "__loom_input_order": ["image"]
+                            }
+                        },
+                        "name": "LoadImage",
+                        "output_node": false,
+                        "category": "image",
+                        "search_aliases": [
+                            "load image",
+                            "open image",
+                            "import image",
+                            "image input",
+                            "upload image",
+                            "read image",
+                            "image loader"
+                        ]
+                    },
+                    "SaveImage": {
+                        "output_is_list": [false],
+                        "has_intermediate_output": false,
+                        "is_input_list": false,
+                        "python_module": "nodes",
+                        "description": "Saves the input images to your ComfyUI output directory.",
+                        "essentials_category": "Basics",
+                        "__loom_input_order": [
+                            "input",
+                            "input_order",
+                            "is_input_list",
+                            "output",
+                            "output_is_list",
+                            "output_name",
+                            "name",
+                            "display_name",
+                            "description",
+                            "python_module",
+                            "category",
+                            "output_node",
+                            "has_intermediate_output",
+                            "search_aliases",
+                            "essentials_category"
+                        ],
+                        "display_name": "Save Image",
+                        "input_order": {
+                            "hidden": [
+                                "prompt",
+                                "extra_pnginfo"
+                            ],
+                            "__loom_input_order": [
+                                "required",
+                                "hidden"
+                            ],
+                            "required": [
+                                "images",
+                                "filename_prefix"
+                            ]
+                        },
+                        "output": ["IMAGE"],
+                        "output_name": ["images"],
+                        "input": {
+                            "hidden": {
+                                "__loom_input_order": [
+                                    "prompt",
+                                    "extra_pnginfo"
+                                ],
+                                "prompt": "PROMPT",
+                                "extra_pnginfo": "EXTRA_PNGINFO"
+                            },
+                            "__loom_input_order": [
+                                "required",
+                                "hidden"
+                            ],
+                            "required": {
+                                "images": [
+                                    "IMAGE",
+                                    {
+                                        "tooltip": "The images to save.",
+                                        "__loom_input_order": ["tooltip"]
+                                    }
+                                ],
+                                "filename_prefix": [
+                                    "STRING",
+                                    {
+                                        "default": "ComfyUI",
+                                        "tooltip": "The prefix for the file to save. This may include formatting information such as %date:yyyy-MM-dd% or %Empty Latent Image.width% to include values from nodes.",
+                                        "__loom_input_order": [
+                                            "default",
+                                            "tooltip"
+                                        ]
+                                    }
+                                ],
+                                "__loom_input_order": [
+                                    "images",
+                                    "filename_prefix"
+                                ]
+                            }
+                        },
+                        "name": "SaveImage",
+                        "output_node": true,
+                        "category": "image",
+                        "search_aliases": [
+                            "save",
+                            "save image",
+                            "export image",
+                            "output image",
+                            "write image",
+                            "download"
+                        ]
+                    }
+                },
+                "title": "kadinsky-upscale.json",
+                "quick_3.(FLKandinskySRUpscale): creativity": 6,
+                "quick_1.(FLKandinskySRModelLoader): precision": "bf16",
+                "quick_workflowOverride": "",
+                "quick_2.(LoadImage): image": "asedgbtdky.png",
+                "quick_3.(FLKandinskySRUpscale): tile_batch_size": 1,
+                "quick_3.(FLKandinskySRUpscale): overlap": 0.25,
+                "x": 7.4298286,
+                "y": 10.155722,
+                "quick_3.(FLKandinskySRUpscale): upscale_factor": "4",
+                "quick_enabled": true,
+                "quick_1.(FLKandinskySRModelLoader): download_if_missing": true,
+                "quick_4.(SaveImage): filename_prefix": "KandinskySR"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": true
+                }
+            ],
+            "id": -466154554,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": "asedgbtdky.png",
+                "x": -659.3318,
+                "y": 959.48663,
+                "label": "image",
+                "quick_enabled": true,
+                "type": "java.awt.image.BufferedImage"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "options": "4\n2",
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "[Ljava.lang.String;",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "[Ljava.lang.String;",
+                    "required": true
+                }
+            ],
+            "id": 226233288,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": "4",
+                "x": -738.85767,
+                "options": "4\n2",
+                "y": 1876.8313,
+                "label": "upscale_factor",
+                "quick_enabled": true,
+                "type": "[Ljava.lang.String;"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.lang.Double",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.lang.Double",
+                    "required": true
+                }
+            ],
+            "id": 1159990217,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": 6,
+                "x": -744.3253,
+                "y": 2669.933,
+                "label": "creativity",
+                "quick_enabled": true,
+                "type": "java.lang.Double"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "image-0",
+                        "nodeID": -681440315
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                }
+            ],
+            "id": -1992356918,
+            "class": "com.loom.graph.nodes.ModuleOutputNode",
+            "properties": {
+                "x": 743.86884,
+                "y": 999.53455,
+                "label": "image-0_",
+                "quick_enabled": true,
+                "type": "java.awt.image.BufferedImage"
+            }
+        }
+    ],
+    "_neu": {"build": {
+        "schema": 1,
+        "app_name": "",
+        "icon_path": "",
+        "packaging": {
+            "identifier": "com.neu.app",
+            "windows_console": false,
+            "app_version": "1.0.0",
+            "java_options": "",
+            "vendor": "Neu",
+            "description": "Application built with Neu",
+            "windows_per_user": true,
+            "windows_upgrade_uuid": "82614bfd-f1ee-3afc-9f80-7bc0fccb624d"
+        }
+    }}
+}

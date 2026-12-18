@@ -1,0 +1,12 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Segment and Crop\n\nConnect the image to `imager` and describe a subject in `textPrompt`, such as “head”. The embedded workflow uses ComfyUI’s `SAM3_Detect` and `CropByBBoxes` with `sam3.1_multiplex_fp16.safetensors`.\n\nUse `cropped-img_` for the first crop and `bbox` for the bounding box data read from the workflow’s text output.",
+  "name": "Segment and Crop",
+  "category": "IMAGE",
+  "short-description": "Find a subject with a text prompt and crop the first detected bounding box.",
+  "version": "1",
+  "dependencies": [
+    "comfyui"
+  ]
+}

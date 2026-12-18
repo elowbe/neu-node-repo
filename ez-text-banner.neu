@@ -1,0 +1,704 @@
+{
+    "nodes": [
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": true
+                }
+            ],
+            "id": 1974470231,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "x": -567.63684,
+                "y": -265.91205,
+                "label": "media",
+                "quick_enabled": true,
+                "type": "java.awt.image.BufferedImage"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "isInstance",
+                        "nodeID": -1452865959
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1974470231
+                    },
+                    "label": "inputImage",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 558630496
+                    },
+                    "label": "text",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 719849057
+                    },
+                    "label": "fontSize",
+                    "ioState": "input",
+                    "type": "java.lang.Integer",
+                    "required": false
+                },
+                {
+                    "label": "outputImage",
+                    "ioState": "output",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                }
+            ],
+            "id": -1775696296,
+            "class": "com.loom.graph.nodes.ImageTextBannerNode",
+            "properties": {
+                "quick_text": "",
+                "x": 432.36316,
+                "y": 355.2547,
+                "quick_fontSize": 0,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1974470231
+                    },
+                    "label": "object",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "className",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "label": "isInstance",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "matchedClass",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                }
+            ],
+            "id": -1452865959,
+            "class": "com.loom.graph.nodes.IsNode",
+            "properties": {
+                "x": -67.63684,
+                "y": 275.2547,
+                "quick_className": "BufferedImage",
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1974470231
+                    },
+                    "label": "object",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "className",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "label": "isInstance",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "matchedClass",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                }
+            ],
+            "id": -991426980,
+            "class": "com.loom.graph.nodes.IsNode",
+            "properties": {
+                "x": -67.63684,
+                "y": 894.2547,
+                "quick_className": "video",
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "isInstance",
+                        "nodeID": -991426980
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1974470231
+                    },
+                    "label": "inputVideo",
+                    "ioState": "input",
+                    "type": "com.jinteractive.media.Video",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 558630496
+                    },
+                    "label": "text",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 719849057
+                    },
+                    "label": "fontSize",
+                    "ioState": "input",
+                    "type": "java.lang.Integer",
+                    "required": false
+                },
+                {
+                    "label": "outputVideo",
+                    "ioState": "output",
+                    "type": "com.jinteractive.media.Video",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                }
+            ],
+            "id": 49153631,
+            "class": "com.loom.graph.nodes.VideoTextBannerNode",
+            "properties": {
+                "quick_text": "",
+                "x": 432.36316,
+                "y": 894.2547,
+                "quick_fontSize": 0,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                }
+            ],
+            "id": 558630496,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": "",
+                "x": -567.63684,
+                "y": 567.08795,
+                "label": "text",
+                "quick_enabled": true,
+                "type": "java.lang.String"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.lang.Double",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.lang.Double",
+                    "required": true
+                }
+            ],
+            "id": 719849057,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": 48,
+                "x": -567.63684,
+                "y": 1266.0879,
+                "label": "fontSize",
+                "quick_enabled": true,
+                "type": "java.lang.Double"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "outputImage",
+                        "nodeID": -1775696296
+                    },
+                    "label": "condition",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "outputImage",
+                        "nodeID": -1775696296
+                    },
+                    "label": "trueValue",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "outputVideo",
+                        "nodeID": 49153631
+                    },
+                    "label": "falseValue",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "else",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                }
+            ],
+            "id": 1172178530,
+            "class": "com.loom.graph.nodes.IfNode",
+            "properties": {
+                "quick_condition": false,
+                "x": 932.36316,
+                "y": 585.2547,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": 1172178530
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.awt.image.BufferedImage",
+                    "required": false
+                }
+            ],
+            "id": 1703085667,
+            "class": "com.loom.graph.nodes.ModuleOutputNode",
+            "properties": {
+                "x": 1432.3632,
+                "y": 584.2547,
+                "label": "output",
+                "quick_enabled": true,
+                "type": "java.awt.image.BufferedImage"
+            }
+        }
+    ],
+    "_neu": {"build": {
+        "schema": 1,
+        "app_name": "",
+        "icon_path": "",
+        "packaging": {
+            "identifier": "com.neu.app",
+            "windows_console": false,
+            "app_version": "1.0.0",
+            "java_options": "",
+            "vendor": "Neu",
+            "description": "Application built with Neu",
+            "windows_per_user": true,
+            "windows_upgrade_uuid": "82614bfd-f1ee-3afc-9f80-7bc0fccb624d"
+        }
+    }}
+}

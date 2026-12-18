@@ -1,0 +1,13 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Unload All\n\nRun this tool between jobs to unload models on the configured ComfyUI and Ollama servers. It requests a ComfyUI memory cleanup and sets the keep-alive time to zero for loaded Ollama models. The graph reads the Ollama address from `OLLAMA_URL`.",
+  "name": "Unload All",
+  "category": "TOOL",
+  "short-description": "Free memory by asking ComfyUI and Ollama to unload their models.",
+  "version": "1",
+  "dependencies": [
+    "comfyui",
+    "ollama"
+  ]
+}

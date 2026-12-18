@@ -1,0 +1,12 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Remove Background\n\nInstall `birefnet.safetensors` for ComfyUI’s background removal loader. Connect an `image` and read `image_`. The graph converts the mask to an alpha channel. Save the result as PNG to keep the transparency.",
+  "name": "Remove Background",
+  "category": "IMAGE",
+  "short-description": "Use BiRefNet to separate the subject and return an image with transparency.",
+  "version": "1",
+  "dependencies": [
+    "comfyui"
+  ]
+}

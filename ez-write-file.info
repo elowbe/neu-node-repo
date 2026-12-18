@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# EZ Write File\n\nConnect `data` and choose a destination in `dir`. The graph creates the directory if needed. Set `name` or leave it empty to generate a UUID. Use `name-prefix` and `name-suffix` to group related files.\n\nIf the name has no extension, the graph infers one from the data. Check `success` and `message` after writing, then use `path` to locate the file.",
+  "name": "EZ Write File",
+  "category": "FILE",
+  "short-description": "Save data with an optional filename, prefix and suffix.",
+  "version": "1",
+  "dependencies": []
+}

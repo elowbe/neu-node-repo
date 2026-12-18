@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# EZ Seed\n\nConnect `seed_` to the sampler. Leave `seed` at −1 for a fresh value each run, or enter a nonnegative integer to repeat a run.",
+  "name": "EZ Seed",
+  "category": "MATH",
+  "short-description": "Use a fixed seed or generate a random integer when the seed is negative or empty.",
+  "version": "1",
+  "dependencies": []
+}

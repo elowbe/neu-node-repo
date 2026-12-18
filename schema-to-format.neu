@@ -1,531 +1,535 @@
-{"nodes": [
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+{
+    "nodes": [
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
                 },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": -1969749947
+                    },
+                    "label": "input",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
                     "label": "output",
-                    "nodeID": -1483711086
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
                 },
-                "label": "input",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": false
-            },
-            {
-                "label": "output",
-                "ioState": "output",
-                "type": "java.lang.String",
-                "required": false
-            },
-            {
-                "label": "processed-output",
-                "ioState": "output",
-                "type": "java.lang.String",
-                "required": false
+                {
+                    "label": "processed-output",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                }
+            ],
+            "id": -1969749952,
+            "class": "com.loom.graph.nodes.ShortTextNode",
+            "properties": {
+                "quick_input": "",
+                "x": -3417.562,
+                "y": -908.5327,
+                "text": "",
+                "quick_enabled": true
             }
-        ],
-        "id": -551904178,
-        "class": "com.loom.graph.nodes.ShortTextNode",
-        "properties": {
-            "quick_input": "class CountryInfo;\n    *name:string\n    *type:string\n    launguages: array[string]",
-            "x": -2363.3945,
-            "y": 615.2038,
-            "text": "",
-            "quick_enabled": true
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+        },
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
                 },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
-                    "label": "updatedJsonObject",
-                    "nodeID": -555003338
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
                 },
-                "label": "inputs",
-                "ioState": "input",
-                "type": "org.json.JSONObject",
-                "required": false
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "script",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": true
-            },
-            {
-                "label": "outputs",
-                "ioState": "output",
-                "type": "org.json.JSONObject",
-                "required": false
-            }
-        ],
-        "id": -1981150911,
-        "class": "com.loom.graph.nodes.GroovyNode",
-        "properties": {
-            "quick_script": "import org.json.JSONObject\nimport org.json.JSONArray\n\nclass SchemaConverter {\n    static final def TYPE_MAPPINGS = [\n        'string': 'string',\n        'number': 'number',\n        'integer': 'integer',\n        'boolean': 'boolean',\n        'object': 'object',\n        'array': 'array'\n    ]\n\n    static def parseArrayType(String type) {\n        def matcher = type =~ /array\\[(.*?)\\]/\n        if (matcher.find()) {\n            def innerType = matcher.group(1)\n            def itemsObj = new JSONObject()\n            itemsObj.put(\"type\", TYPE_MAPPINGS[innerType] ?: innerType)\n            \n            def arrayObj = new JSONObject()\n            arrayObj.put(\"type\", \"array\")\n            arrayObj.put(\"items\", itemsObj)\n            return arrayObj\n        }\n        return null\n    }\n\n    static def convertToSchema(String skeleton) {\n        def lines = skeleton.readLines()\n        def className = ''\n        def properties = new JSONObject()\n        def required = new JSONArray()\n\n        lines.each { line ->\n            line = line.trim()\n            if (!line) return\n\n            // Handle class definition\n            if (line.startsWith('class ')) {\n                className = line.substring(6).trim().split(';')[0]\n                return\n            }\n\n            // Handle property definition\n            def parts = line.split(':')\n            if (parts.size() != 2) return\n\n            def propertyName = parts[0].trim()\n            def propertyType = parts[1].trim()\n            \n            // Check if property is required\n            if (propertyName.startsWith('*')) {\n                propertyName = propertyName.substring(1)\n                required.put(propertyName)\n            }\n\n            // Handle array types\n            def arraySchema = parseArrayType(propertyType)\n            if (arraySchema) {\n                properties.put(propertyName, arraySchema)\n                return\n            }\n\n            // Handle basic types\n            def propertyObj = new JSONObject()\n            propertyObj.put(\"type\", TYPE_MAPPINGS[propertyType] ?: propertyType)\n            properties.put(propertyName, propertyObj)\n        }\n\n        def schema = new JSONObject()\n        schema.put(\"type\", \"object\")\n        schema.put(\"properties\", properties)\n        \n        if (required.length() > 0) {\n            schema.put(\"required\", required)\n        }\n\n        return schema\n    }\n}\n\n// Handle input/output\nString skeletonInput = inputs.get(\"skeleton\")\nString schemaOutput = SchemaConverter.convertToSchema(skeletonInput)\noutputs.put(\"schema\", schemaOutput)",
-            "x": -686.5991,
-            "quick_inputs": {},
-            "y": 380.97473,
-            "quick_enabled": true,
-            "script": ""
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {
+                        "label": "updatedJsonObject",
+                        "nodeID": -1969749950
+                    },
+                    "label": "inputs",
+                    "ioState": "input",
+                    "type": "org.json.JSONObject",
+                    "required": false
                 },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
-                    "label": "jsonObject",
-                    "nodeID": -71542531
+                {
+                    "connected": {"label": ""},
+                    "label": "script",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
                 },
-                "label": "jsonObject",
-                "ioState": "input",
-                "type": "org.json.JSONObject",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "key",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "output",
-                    "nodeID": -551904178
-                },
-                "label": "value",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": true
-            },
-            {
-                "label": "updatedJsonObject",
-                "ioState": "output",
-                "type": "org.json.JSONObject",
-                "required": false
-            }
-        ],
-        "id": -555003338,
-        "class": "com.loom.graph.nodes.JsonObjectPutNode",
-        "properties": {
-            "quick_key": "skeleton",
-            "x": -1388.8759,
-            "y": 317.97363,
-            "quick_enabled": true
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "initialJson",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": false
-            },
-            {
-                "label": "jsonObject",
-                "ioState": "output",
-                "type": "org.json.JSONObject",
-                "required": false
-            }
-        ],
-        "id": -71542531,
-        "class": "com.loom.graph.nodes.JsonObjectCreateNode",
-        "properties": {
-            "quick_initialJson": "",
-            "x": -2322.5754,
-            "y": 183.17505,
-            "quick_enabled": true
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
+                {
                     "label": "outputs",
-                    "nodeID": -1981150911
-                },
-                "label": "jsonObject",
-                "ioState": "input",
-                "type": "org.json.JSONObject",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "key",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": true
-            },
-            {
-                "label": "value",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": false
+                }
+            ],
+            "id": -1969749951,
+            "class": "com.loom.graph.nodes.GroovyNode",
+            "properties": {
+                "quick_script": "import org.json.JSONObject\nimport org.json.JSONArray\nimport java.util.List\n\nclass SchemaConverter {\n\n    static final def TYPE_MAPPINGS = [\n        'string' : 'string',\n        'number' : 'number',\n        'integer': 'integer',\n        'boolean': 'boolean',\n        'object' : 'object',\n        'array'  : 'array'\n    ]\n\n    /**\n     * Parses:\n     *   enum[male,female]\n     *\n     * Into:\n     * {\n     *   \"type\": \"string\",\n     *   \"enum\": [\"male\", \"female\"]\n     * }\n     */\n    static def parseEnumType(String type) {\n        def matcher = type =~ /^enum\\[(.*)\\]$/\n        if (!matcher.find()) return null\n\n        def body = matcher.group(1).trim()\n        def values = new JSONArray()\n\n        if (body) {\n            body.split(',').each { value ->\n                value = value.trim()\n\n                // Optionally remove surrounding quotes\n                if ((value.startsWith('\"') && value.endsWith('\"')) ||\n                    (value.startsWith(\"'\") && value.endsWith(\"'\"))) {\n                    value = value.substring(1, value.length() - 1)\n                }\n\n                values.put(value)\n            }\n        }\n\n        def schema = new JSONObject()\n        schema.put(\"type\", \"string\")\n        schema.put(\"enum\", values)\n\n        return schema\n    }\n\n    /**\n     * Parses:\n     *   array[string]\n     *   array[object{name:string}]\n     *   array[enum[male,female]]\n     */\n    static def parseArrayType(String type) {\n        def matcher = type =~ /^array\\[(.*)\\]$/\n        if (!matcher.find()) return null\n\n        def innerType = matcher.group(1).trim()\n\n        def arrayObj = new JSONObject()\n        arrayObj.put(\"type\", \"array\")\n        arrayObj.put(\"items\", resolveType(innerType))\n\n        return arrayObj\n    }\n\n    /**\n     * Parses:\n     *   object{name:string,age:integer}\n     *\n     * Supports:\n     *   object{*name:string}\n     *   object{gender:enum[male,female]}\n     *   object{tags:array[string]}\n     *   object{people:array[object{name:string}]}\n     */\n    static def parseInlineObject(String type) {\n        def matcher = type =~ /^object\\{(.*)\\}$/\n        if (!matcher.find()) return null\n\n        def body = matcher.group(1).trim()\n\n        def properties = new JSONObject()\n        def required = new JSONArray()\n\n        def fields = splitFields(body)\n\n        fields.each { field ->\n            field = field.trim()\n            if (!field) return\n\n            def colonIdx = field.indexOf(':')\n            if (colonIdx < 0) return\n\n            def rawName = field.substring(0, colonIdx).trim()\n            def rawType = field.substring(colonIdx + 1).trim()\n\n            def isRequired = rawName.startsWith('*')\n            def propName = isRequired\n                    ? rawName.substring(1).trim()\n                    : rawName\n\n            if (isRequired) {\n                required.put(propName)\n            }\n\n            properties.put(\n                propName,\n                resolveType(rawType)\n            )\n        }\n\n        def schema = new JSONObject()\n        schema.put(\"type\", \"object\")\n        schema.put(\"properties\", properties)\n\n        if (required.length() > 0) {\n            schema.put(\"required\", required)\n        }\n\n        return schema\n    }\n\n    /**\n     * Resolves any supported DSL type.\n     *\n     * Supported:\n     *\n     * string\n     * number\n     * integer\n     * boolean\n     *\n     * enum[a,b,c]\n     *\n     * array[string]\n     * array[enum[a,b,c]]\n     * array[object{name:string}]\n     *\n     * object{name:string}\n     * object{gender:enum[male,female]}\n     */\n    static def resolveType(String rawType) {\n        rawType = rawType.trim()\n\n        // 1. Enum\n        def enumSchema = parseEnumType(rawType)\n        if (enumSchema) {\n            return enumSchema\n        }\n\n        // 2. Inline object\n        def inlineObj = parseInlineObject(rawType)\n        if (inlineObj) {\n            return inlineObj\n        }\n\n        // 3. Array\n        def arraySchema = parseArrayType(rawType)\n        if (arraySchema) {\n            return arraySchema\n        }\n\n        // 4. Scalar/basic type\n        def propObj = new JSONObject()\n\n        propObj.put(\n            \"type\",\n            TYPE_MAPPINGS[rawType] ?: rawType\n        )\n\n        return propObj\n    }\n\n    /**\n     * Splits comma-separated fields while respecting nested:\n     *\n     * {}\n     * []\n     *\n     * Example:\n     *\n     * name:string,\n     * gender:enum[male,female],\n     * addr:object{city:string,state:string}\n     *\n     * becomes:\n     *\n     * [\n     *   \"name:string\",\n     *   \"gender:enum[male,female]\",\n     *   \"addr:object{city:string,state:string}\"\n     * ]\n     */\n    static List<String> splitFields(String body) {\n        def fields = []\n        def depth = 0\n        def current = new StringBuilder()\n\n        body.each { ch ->\n\n            if (ch in ['{', '[']) {\n                depth++\n            } else if (ch in ['}', ']']) {\n                depth--\n            }\n\n            if (ch == ',' && depth == 0) {\n                fields << current.toString()\n                current = new StringBuilder()\n            } else {\n                current.append(ch)\n            }\n        }\n\n        if (current.length() > 0) {\n            fields << current.toString()\n        }\n\n        return fields\n    }\n\n    /**\n     * Main entry point.\n     *\n     * DSL example:\n     *\n     * class Person;\n     * *name: string\n     * *gender: enum[male,female]\n     * age: integer\n     * tags: array[string]\n     */\n    static def convertToSchema(String skeleton) {\n\n        def lines = skeleton.readLines()\n\n        def properties = new JSONObject()\n        def required = new JSONArray()\n\n        lines.each { line ->\n            line = line.trim()\n\n            if (!line) return\n\n            // Ignore class declaration\n            if (line.startsWith('class ')) {\n                return\n            }\n\n            // Split only on first colon\n            def colonIdx = line.indexOf(':')\n\n            if (colonIdx < 0) {\n                return\n            }\n\n            def rawName = line.substring(0, colonIdx).trim()\n            def rawType = line.substring(colonIdx + 1).trim()\n\n            def isRequired = rawName.startsWith('*')\n\n            def propName = isRequired\n                    ? rawName.substring(1).trim()\n                    : rawName\n\n            if (isRequired) {\n                required.put(propName)\n            }\n\n            properties.put(\n                propName,\n                resolveType(rawType)\n            )\n        }\n\n        def schema = new JSONObject()\n\n        schema.put(\"type\", \"object\")\n        schema.put(\"properties\", properties)\n\n        if (required.length() > 0) {\n            schema.put(\"required\", required)\n        }\n\n        return schema\n    }\n}\n\n\n// ── Handle input/output ─────────────────────────────────────────────\n\nString skeletonInput = inputs.get(\"skeleton\")\n\ndef schemaOutput =\n        SchemaConverter.convertToSchema(skeletonInput)\n\noutputs.put(\n    \"schema\",\n    schemaOutput.toString()\n)",
+                "x": -1741.7666,
+                "quick_inputs": "",
+                "y": -1196.7618,
+                "quick_enabled": true,
+                "script": ""
             }
-        ],
-        "id": 647104749,
-        "class": "com.loom.graph.nodes.JsonObjectGetNode",
-        "properties": {
-            "quick_key": "schema",
-            "x": 1229.144,
-            "y": 1798.2045,
-            "quick_enabled": true
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+        },
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
                 },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
                 },
-                "label": "value",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": false
-            },
-            {
-                "label": "output",
-                "ioState": "output",
-                "type": "java.lang.String",
-                "required": true
-            }
-        ],
-        "id": -1483711086,
-        "class": "com.loom.graph.nodes.ModuleInputNode",
-        "properties": {
-            "quick_value": "class CountryInfo\n    *name:string\n    *type:string\n    languages: array[string]",
-            "options": "Text\nSelect\nNumber\nTrue/False\nJSON\nImage\nVideo\nList\nAny\n",
-            "x": -3363.7542,
-            "y": 715.52014,
-            "label": "schema",
-            "quick_enabled": true,
-            "type": "java.lang.String"
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
                 },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
+                {
+                    "connected": {
+                        "label": "jsonObject",
+                        "nodeID": -1969749949
+                    },
                     "label": "jsonObject",
-                    "nodeID": 186755982
+                    "ioState": "input",
+                    "type": "org.json.JSONObject",
+                    "required": true
                 },
-                "label": "value",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": false
-            }
-        ],
-        "id": 496072631,
-        "class": "com.loom.graph.nodes.ModuleOutputNode",
-        "properties": {
-            "quick_value": "",
-            "options": "Text\nSelect\nNumber\nTrue/False\nJSON\nImage\nVideo\nList\nAny\n",
-            "x": 3212.1118,
-            "y": 1665.8013,
-            "label": "format",
-            "quick_enabled": true,
-            "type": "org.json.JSONObject"
-        }
-    },
-    {
-        "attributes": [
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
+                {
+                    "connected": {"label": ""},
+                    "label": "key",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
                 },
-                "label": "enabled",
-                "ioState": "input",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "label": "enabled_",
-                "ioState": "output",
-                "type": "java.lang.Boolean",
-                "required": true
-            },
-            {
-                "connected": {
-                    "label": "",
-                    "nodeID": 0
-                },
-                "label": "sync",
-                "ioState": "input",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "label": "_sync",
-                "ioState": "output",
-                "type": "java.lang.Object",
-                "required": false
-            },
-            {
-                "connected": {
+                {
+                    "connected": {
+                        "label": "output",
+                        "nodeID": -1969749952
+                    },
                     "label": "value",
-                    "nodeID": 647104749
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": true
                 },
-                "label": "initialJson",
-                "ioState": "input",
-                "type": "java.lang.String",
-                "required": false
-            },
-            {
-                "label": "jsonObject",
-                "ioState": "output",
-                "type": "org.json.JSONObject",
-                "required": false
+                {
+                    "label": "updatedJsonObject",
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": false
+                }
+            ],
+            "id": -1969749950,
+            "class": "com.loom.graph.nodes.JsonObjectPutNode",
+            "properties": {
+                "quick_key": "skeleton",
+                "quick_jsonObject": "",
+                "x": -2444.0435,
+                "y": -1259.763,
+                "quick_enabled": true
             }
-        ],
-        "id": 186755982,
-        "class": "com.loom.graph.nodes.JsonObjectCreateNode",
-        "properties": {
-            "quick_initialJson": "",
-            "x": 2110.7383,
-            "y": 1417.7667,
-            "quick_enabled": true
+        },
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "initialJson",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "jsonObject",
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": false
+                }
+            ],
+            "id": -1969749949,
+            "class": "com.loom.graph.nodes.JsonObjectCreateNode",
+            "properties": {
+                "quick_initialJson": "",
+                "x": -3377.743,
+                "y": -1394.5615,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "outputs",
+                        "nodeID": -1969749951
+                    },
+                    "label": "jsonObject",
+                    "ioState": "input",
+                    "type": "org.json.JSONObject",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "key",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "label": "value",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                }
+            ],
+            "id": -1969749948,
+            "class": "com.loom.graph.nodes.JsonObjectGetNode",
+            "properties": {
+                "quick_key": "schema",
+                "quick_jsonObject": "",
+                "x": -923.16626,
+                "y": -1153.2463,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "output",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                }
+            ],
+            "id": -1969749947,
+            "class": "com.loom.graph.nodes.ModuleInputNode",
+            "properties": {
+                "quick_value": "class ImageDescription;\nhigh_level_description: string\n*style_description: object{aesthetics:string,lighting:string,photo:string,medium:string,color_palette:array[string]}\n*compositional_deconstruction: object{background:string}",
+                "options": "Text\nSelect\nNumber\nTrue/False\nJSON\nImage\nVideo\nList\nFile\nAny\nBool\nBoolean\nString\nInteger\nInt\nFloat\nDouble\nLong\nArray\nJSONArray\nJSONObject",
+                "x": -4418.922,
+                "y": -862.2164,
+                "label": "schema",
+                "quick_enabled": true,
+                "type": "java.lang.String"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "jsonObject",
+                        "nodeID": -1969749945
+                    },
+                    "label": "value",
+                    "ioState": "input",
+                    "type": "org.json.JSONObject",
+                    "required": false
+                }
+            ],
+            "id": -1969749946,
+            "class": "com.loom.graph.nodes.ModuleOutputNode",
+            "properties": {
+                "quick_value": {},
+                "options": "Text\nSelect\nNumber\nTrue/False\nJSON\nImage\nVideo\nList\nFile\nAny\nBool\nBoolean\nString\nInteger\nInt\nFloat\nDouble\nLong\nArray\nJSONArray\nJSONObject",
+                "x": 1016.37286,
+                "y": -1011.36383,
+                "label": "format",
+                "quick_enabled": true,
+                "type": "org.json.JSONObject"
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {"label": ""},
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "value",
+                        "nodeID": -1969749948
+                    },
+                    "label": "initialJson",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "jsonObject",
+                    "ioState": "output",
+                    "type": "org.json.JSONObject",
+                    "required": false
+                }
+            ],
+            "id": -1969749945,
+            "class": "com.loom.graph.nodes.JsonObjectCreateNode",
+            "properties": {
+                "quick_initialJson": "",
+                "x": -85.00067,
+                "y": -1259.3984,
+                "quick_enabled": true
+            }
         }
-    }
-]}
+    ],
+    "_neu": {"build": {
+        "schema": 1,
+        "app_name": "",
+        "icon_path": "",
+        "packaging": {
+            "identifier": "com.neu.app",
+            "windows_console": false,
+            "app_version": "1.0.0",
+            "java_options": "",
+            "vendor": "Neu",
+            "description": "Application built with Neu",
+            "windows_per_user": true,
+            "windows_upgrade_uuid": "82614bfd-f1ee-3afc-9f80-7bc0fccb624d"
+        }
+    }}
+}

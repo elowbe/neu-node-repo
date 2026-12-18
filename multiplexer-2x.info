@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Multiplexer 2×\n\nSet `key_1` and `key_2` to distinct labels and connect their corresponding `value_1` and `value_2` inputs. Pass the desired label to `key` and read the selection from `value`.",
+  "name": "Multiplexer 2×",
+  "category": "LOGIC",
+  "short-description": "Select one of two values by matching a key.",
+  "version": "1",
+  "dependencies": []
+}

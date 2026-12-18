@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Resize Folder\n\nOpen Batch Image Resizer, enter the input directory and choose a maximum resolution. Set a separate output directory to keep the resized files apart from the originals. Leaving it blank writes results into the input directory after confirmation.\n\nClick **Resize images** and follow the progress bar. The tool processes the selected folder only.",
+  "name": "Resize Folder",
+  "category": "TOOL",
+  "short-description": "Batch resize a folder of images while preserving aspect ratios.",
+  "version": "1",
+  "dependencies": []
+}

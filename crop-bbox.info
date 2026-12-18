@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Crop Bounding Box\n\nConnect `inputImage` and pass a `bbox_obj` with pixel coordinates, for example `{\"x\":40,\"y\":20,\"width\":320,\"height\":180}`.\n\nThe graph limits the box to the image bounds. Use `cropped-img` for the crop, `x_`, `y_`, `width_` and `height_` for the adjusted box, or `img_width_` and `img_height_` for the source size. Check `crop-error_` if the crop fails.",
+  "name": "Crop Bounding Box",
+  "category": "IMAGE",
+  "short-description": "Crop an image to a JSON bounding box and report the adjusted coordinates.",
+  "version": "1",
+  "dependencies": []
+}

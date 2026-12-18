@@ -1,0 +1,304 @@
+{
+    "nodes": [
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "trigger",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "success",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "statusCode",
+                    "ioState": "output",
+                    "type": "java.lang.Integer",
+                    "required": false
+                },
+                {
+                    "label": "rawResponse",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "done",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                }
+            ],
+            "id": 1841496174,
+            "class": "com.loom.graph.nodes.UnloadModelsComfyUINode",
+            "properties": {
+                "x": -610.49365,
+                "y": -407.24533,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "trigger",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "connected": {
+                        "label": "value",
+                        "nodeID": -1317273488
+                    },
+                    "label": "serverUrl",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "success",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": false
+                },
+                {
+                    "label": "unloadedModels",
+                    "ioState": "output",
+                    "type": "org.json.JSONArray",
+                    "required": false
+                },
+                {
+                    "label": "model",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "ollamaUrl",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "rawResponse",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "status",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": false
+                },
+                {
+                    "label": "done",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                }
+            ],
+            "id": -1994850193,
+            "class": "com.loom.graph.nodes.UnloadModelsOllamaNode",
+            "properties": {
+                "quick_serverUrl": "http://localhost:11434",
+                "x": -190.60414,
+                "y": -524.25995,
+                "quick_enabled": true
+            }
+        },
+        {
+            "attributes": [
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "enabled",
+                    "ioState": "input",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "enabled_",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "sync",
+                    "ioState": "input",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "_sync",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "error",
+                    "ioState": "output",
+                    "type": "java.lang.Object",
+                    "required": false
+                },
+                {
+                    "label": "success",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "message",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "connected": {
+                        "label": "",
+                        "nodeID": 0
+                    },
+                    "label": "variableName",
+                    "ioState": "input",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "label": "value",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                },
+                {
+                    "label": "exists",
+                    "ioState": "output",
+                    "type": "java.lang.Boolean",
+                    "required": true
+                },
+                {
+                    "label": "allVariables",
+                    "ioState": "output",
+                    "type": "java.lang.String",
+                    "required": true
+                }
+            ],
+            "id": -1317273488,
+            "class": "com.loom.graph.nodes.EnvironmentVariableNode",
+            "properties": {
+                "quick_variableName": "OLLAMA_URL",
+                "x": -968.631,
+                "y": 76.01944,
+                "quick_enabled": true
+            }
+        }
+    ],
+    "_neu": {"build": {
+        "schema": 1,
+        "app_name": "",
+        "icon_path": "",
+        "packaging": {
+            "identifier": "com.neu.app",
+            "windows_console": false,
+            "app_version": "1.0.0",
+            "java_options": "",
+            "vendor": "Neu",
+            "description": "Application built with Neu",
+            "windows_per_user": true,
+            "windows_upgrade_uuid": "82614bfd-f1ee-3afc-9f80-7bc0fccb624d"
+        }
+    }}
+}

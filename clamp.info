@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# Clamp\n\nSet `min` and `max` and connect a `number`. Use `clamped_` for the bounded value or `clamped_int_` to drop its fractional part.\n\nFor example, with limits of 0 and 10, an input of 13 returns 10.",
+  "name": "Clamp",
+  "category": "MATH",
+  "short-description": "Keep a number within a minimum and maximum.",
+  "version": "1",
+  "dependencies": []
+}

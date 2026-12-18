@@ -1,0 +1,10 @@
+{
+  "featured": false,
+  "author": "kingroka",
+  "markdown-readme": "# EZ Text Banner\n\nConnect `media` and enter the caption in `text`. Set `fontSize` to control the lettering. The default is 48. Use `output` for the captioned media.",
+  "name": "EZ Text Banner",
+  "category": "IMAGE",
+  "short-description": "Add a text banner below an image or video.",
+  "version": "1",
+  "dependencies": []
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community nodes · Neu</title>
+  <link rel="icon" href="neu.png">
+  <link rel="stylesheet" href="editor.css">
+  <script type="module" src="editor.mjs"></script>
+</head>
+<body>
+  <header>
+    <img src="neu.png" width="34" height="34" alt="Neu">
+    <strong>Community nodes</strong>
+    <span class="repo"><i data-icon="folder"></i><span id="repo"></span></span>
+    <div class="spacer"></div>
+    <button id="refresh" class="quiet" title="Refresh from disk" aria-label="Refresh from disk"><i data-icon="refresh"></i><span>Refresh</span></button>
+    <button id="import" class="primary"><i data-icon="plus"></i>Import node</button>
+  </header>
+
+  <div class="workspace">
+    <aside aria-label="Repository">
+      <div class="filters">
+        <label class="search">
+          <i data-icon="search"></i>
+          <input type="search" id="search" placeholder="Search nodes" aria-label="Search nodes" autocomplete="off">
+          <kbd id="shortcut">⌘ K</kbd>
+        </label>
+        <select id="filter" aria-label="Filter by category"></select>
+        <nav aria-label="Filter nodes">
+          <button data-filter="all" aria-pressed="true">All <span id="count"></span></button>
+          <button data-filter="featured" aria-pressed="false"><i data-icon="star"></i>Featured</button>
+          <button data-filter="review" aria-pressed="false">Review <span id="issues"></span></button>
+        </nav>
+      </div>
+      <div id="list"></div>
+    </aside>
+
+    <main>
+      <button id="back" class="quiet"><i data-icon="back"></i>All nodes</button>
+      <div id="empty" hidden>
+        <i data-icon="nodes"></i>
+        <h1>Import a graph to get started</h1>
+        <button class="primary" id="first"><i data-icon="plus"></i>Import node</button>
+      </div>
+      <form id="listing" autocomplete="off" hidden>
+        <div class="toolbar">
+          <h1 id="title"></h1>
+          <button type="button" id="featured" aria-pressed="false"><i data-icon="star"></i>Featured</button>
+          <div class="spacer"></div>
+          <button type="button" id="revert" class="quiet">Revert</button>
+          <button type="submit" id="save" class="primary" title="Save changes (⌘ S or Ctrl+S)"><i data-icon="save"></i>Save changes</button>
+        </div>
+        <div id="warnings" hidden></div>
+        <div class="columns">
+          <section class="fields" aria-label="Listing details">
+            <div class="pair">
+              <label>Display name<input name="name" required></label>
+              <label>File name
+                <span class="filename"><input name="stem" required spellcheck="false" pattern="[A-Za-z0-9][A-Za-z0-9._\-]*" title="Use letters, numbers, hyphens, dots and underscores"><span>.neu</span></span>
+              </label>
+            </div>
+            <label>Short description<textarea name="short-description" rows="2" placeholder="What does this node do?"></textarea></label>
+            <div>
+              <div class="attributes">
+                <label>Category<input name="category" list="categories" required></label>
+                <datalist id="categories"></datalist>
+                <label>Author<input name="author" placeholder="Username"></label>
+                <label>Version<input name="version" placeholder="1"></label>
+              </div>
+              <small id="destination"></small>
+            </div>
+            <label>Dependencies
+              <input name="dependencies" placeholder="None" spellcheck="false">
+              <small>Separate names with commas.</small>
+            </label>
+            <label class="readme">
+              <span>Readme<small>Markdown</small></span>
+              <textarea name="markdown-readme" rows="9" placeholder="Explain setup, inputs and outputs, or add a usage example."></textarea>
+            </label>
+          </section>
+
+          <section class="assets" aria-label="Files and preview">
+            <div class="section-title">
+              <h2>Listing preview</h2>
+              <button type="button" id="choose-image" class="link"><i data-icon="image"></i><span>Add image</span></button>
+              <button type="button" id="clear-image" class="link" title="Remove preview image" aria-label="Remove preview image"><i data-icon="close"></i></button>
+            </div>
+            <div class="preview">
+              <div id="art"></div>
+              <div class="caption">
+                <div><span id="preview-category"></span><i data-icon="star" id="preview-star"></i></div>
+                <h3 id="preview-name"></h3>
+                <small id="byline"></small>
+                <p id="preview-description"></p>
+              </div>
+            </div>
+            <div class="section-title">
+              <h2>Graph file</h2>
+              <button type="button" class="link" id="replace"><i data-icon="replace"></i>Replace</button>
+            </div>
+            <div class="graph">
+              <i data-icon="nodes"></i>
+              <div><strong id="graph-name"></strong><small id="graph-stats"></small></div>
+              <a id="download" aria-label="Download graph" title="Download original graph"><i data-icon="download"></i></a>
+            </div>
+            <details id="ports">
+              <summary></summary>
+              <div></div>
+            </details>
+            <small id="paths" hidden>This graph contains local file paths. Check them before publishing.</small>
+            <button type="button" id="delete" class="quiet"><i data-icon="trash"></i>Delete node</button>
+          </section>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <dialog id="importer" aria-labelledby="import-title">
+    <div class="section-title">
+      <h2 id="import-title">Import node</h2>
+      <button id="cancel" class="quiet" aria-label="Close"><i data-icon="close"></i></button>
+    </div>
+    <button id="browse"><i data-icon="folder"></i>Choose a .neu file</button>
+    <h3>Neu library</h3>
+    <div id="library"></div>
+    <small>Matching files keep their listing details. Review changes before saving.</small>
+  </dialog>
+  <input id="graph-file" type="file" accept=".neu" hidden>
+  <input id="image-file" type="file" accept=".gif,.png,.jpg,.jpeg" hidden>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>
